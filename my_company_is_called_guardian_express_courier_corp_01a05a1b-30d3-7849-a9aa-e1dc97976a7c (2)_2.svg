@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 120" width="540" height="120" fill="none">
+  <!-- Crest / Shield Icon -->
+  <g transform="translate(10, 10)">
+    <!-- Outer Shield Contour -->
+    <path d="M50 5 L88 20 C88 58 70 85 50 96 C30 85 12 58 12 20 Z" fill="#121212" stroke="#C5A059" stroke-width="3.5" stroke-linejoin="round"/>
+    
+    <!-- Inner Shield Inset -->
+    <path d="M50 12 L81 25 C81 55 66 77 50 87 C34 77 19 55 19 25 Z" fill="#1A1A1A" stroke="#E2C889" stroke-width="1.2" opacity="0.85"/>
+    
+    <!-- Heraldic Wings / Chevron Wings -->
+    <path d="M28 34 L50 20 L72 34 L66 42 L50 31 L34 42 Z" fill="#C5A059"/>
+    <path d="M31 46 L50 34 L69 46 L64 53 L50 43 L36 53 Z" fill="#E2C889" opacity="0.9"/>
+    
+    <!-- Center Guardian Star / Compass & Monogram -->
+    <circle cx="50" cy="62" r="14" fill="#01411C" stroke="#C5A059" stroke-width="2"/>
+    <path d="M50 52 L52.8 59.2 L60 62 L52.8 64.8 L50 72 L47.2 64.8 L40 62 L47.2 59.2 Z" fill="#E2C889"/>
+    
+    <!-- Fast Motion Wings accents -->
+    <path d="M6 30 L16 35 L12 40 Z" fill="#C5A059" opacity="0.75"/>
+    <path d="M94 30 L84 35 L88 40 Z" fill="#C5A059" opacity="0.75"/>
+  </g>
+
+  <!-- Typography -->
+  <g transform="translate(120, 24)">
+    <!-- GUARDIAN -->
+    <text x="0" y="38" font-family="'Playfair Display', Georgia, serif" font-size="36" font-weight="700" letter-spacing="4" fill="#FFFFFF">GUARDIAN</text>
+    
+    <!-- EXPRESS -->
+    <text x="238" y="38" font-family="'Inter', sans-serif" font-size="34" font-weight="800" letter-spacing="5" fill="#C5A059">EXPRESS</text>
+    
+    <!-- Subtitle: COURIER CORP. -->
+    <text x="3" y="66" font-family="'Inter', sans-serif" font-size="12" font-weight="600" letter-spacing="6.5" fill="#A0AEC0">COURIER CORP.</text>
+
+    <!-- Dividing accent lines -->
+    <line x1="168" y1="62" x2="395" y2="62" stroke="#C5A059" stroke-width="1" opacity="0.6"/>
+    
+    <!-- Micro Tagline -->
+    <text x="3" y="82" font-family="'Inter', sans-serif" font-size="9" font-weight="500" letter-spacing="2" fill="#01411C" opacity="0.9">LEGAL &amp; MEDICAL LOGISTICS • CALGARY</text>
+  </g>
+</svg>

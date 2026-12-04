@@ -1,0 +1,8 @@
+{
+  "name": "Guardian Express Courier Corp",
+  "description": "Secure, reliable legal, medical, and regional courier services based in Calgary, serving Alberta, BC, and Saskatchewan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

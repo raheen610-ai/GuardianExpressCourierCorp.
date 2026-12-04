@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pharmacare — Standard Clinical Rates (2026) | Guardian Express Courier Corp.</title>
+  <style>
+    /* Scoped Pharmacare Clinical Blue Theme */
+    .pc-rates-section {
+      --pc-navy: #0B2545;
+      --pc-blue: #1352A2;
+      --pc-blue-bright: #1D6FD8;
+      --pc-blue-light: #EFF6FF;
+      --pc-blue-border: #D6E4F5;
+      --pc-surface: #FFFFFF;
+      --pc-bg: #F6F9FC;
+      --pc-text: #1E293B;
+      --pc-muted: #52657A;
+
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background-color: var(--pc-bg);
+      color: var(--pc-text);
+      padding: 56px 20px;
+      line-height: 1.55;
+    }
+
+    .pc-container {
+      max-width: 1040px;
+      margin: 0 auto;
+    }
+
+    /* Header */
+    .pc-header {
+      background: linear-gradient(135deg, var(--pc-navy) 0%, var(--pc-blue) 100%);
+      color: #FFFFFF;
+      border-radius: 16px;
+      padding: 40px 36px;
+      margin-bottom: 32px;
+      box-shadow: 0 12px 30px rgba(11, 37, 69, 0.14);
+    }
+
+    .pc-eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .pc-header h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.75rem, 3vw, 2.35rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .pc-subtitle {
+      margin: 0 0 20px;
+      color: #DBEAFE;
+      font-size: 1rem;
+      max-width: 720px;
+    }
+
+    .pc-trust-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .pc-badge {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #FFFFFF;
+      background: rgba(255, 255, 255, 0.12);
+      padding: 6px 12px;
+      border-radius: 8px;
+    }
+
+    /* Rate Cards */
+    .pc-card {
+      background: var(--pc-surface);
+      border: 1px solid var(--pc-blue-border);
+      border-radius: 14px;
+      margin-bottom: 26px;
+      overflow: hidden;
+      box-shadow: 0 4px 14px rgba(11, 37, 69, 0.05);
+    }
+
+    .pc-card-header {
+      background: var(--pc-blue-light);
+      border-bottom: 1px solid var(--pc-blue-border);
+      padding: 18px 24px;
+    }
+
+    .pc-card-header h2 {
+      margin: 0;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--pc-navy);
+    }
+
+    .pc-card-header p {
+      margin: 4px 0 0;
+      font-size: 0.88rem;
+      color: var(--pc-muted);
+    }
+
+    /* Responsive Tables */
+    .pc-table-wrap {
+      width: 100%;
+      overflow-x: auto;
+    }
+
+    .pc-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      min-width: 580px;
+    }
+
+    .pc-table thead th {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--pc-blue);
+      background: #FAFCFF;
+      padding: 14px 24px;
+      border-bottom: 1px solid var(--pc-blue-border);
+    }
+
+    .pc-table tbody td {
+      padding: 15px 24px;
+      border-bottom: 1px solid #EEF3F9;
+      vertical-align: middle;
+      font-size: 0.94rem;
+    }
+
+    .pc-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    .pc-table tbody tr:hover {
+      background-color: #F8FBFF;
+    }
+
+    .pc-service-name {
+      font-weight: 600;
+      color: var(--pc-navy);
+    }
+
+    .pc-notes {
+      color: var(--pc-muted);
+      font-size: 0.88rem;
+    }
+
+    .pc-price {
+      font-weight: 700;
+      color: var(--pc-blue);
+      white-space: nowrap;
+      font-size: 1rem;
+    }
+
+    .pc-quote-pill {
+      display: inline-block;
+      background: var(--pc-blue-light);
+      color: var(--pc-blue);
+      border: 1px solid #B7D3F8;
+      font-weight: 700;
+      font-size: 0.84rem;
+      padding: 5px 12px;
+      border-radius: 999px;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .pc-quote-pill:hover {
+      background: var(--pc-blue);
+      color: #FFFFFF;
+    }
+
+    /* Footer CTA */
+    .pc-cta-box {
+      background: var(--pc-surface);
+      border: 1px solid var(--pc-blue-border);
+      border-left: 5px solid var(--pc-blue);
+      border-radius: 14px;
+      padding: 26px 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      margin-top: 12px;
+    }
+
+    .pc-cta-box h3 {
+      margin: 0 0 4px;
+      color: var(--pc-navy);
+      font-size: 1.15rem;
+    }
+
+    .pc-cta-box p {
+      margin: 0;
+      color: var(--pc-muted);
+      font-size: 0.92rem;
+    }
+
+    .pc-cta-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .pc-btn-primary,
+    .pc-btn-secondary {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      text-decoration: none;
+      transition: transform 0.12s ease, background 0.15s ease;
+    }
+
+    .pc-btn-primary {
+      background: var(--pc-blue);
+      color: #FFFFFF;
+    }
+
+    .pc-btn-primary:hover {
+      background: var(--pc-navy);
+      transform: translateY(-1px);
+    }
+
+    .pc-btn-secondary {
+      background: var(--pc-blue-light);
+      color: var(--pc-navy);
+      border: 1px solid var(--pc-blue-border);
+    }
+
+    .pc-btn-secondary:hover {
+      background: #DCEBFF;
+    }
+
+    .pc-footnote {
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--pc-muted);
+      margin-top: 20px;
+    }
+
+    @media (max-width: 640px) {
+      .pc-header {
+        padding: 28px 22px;
+      }
+      .pc-table thead th,
+      .pc-table tbody td {
+        padding: 12px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<section class="pc-rates-section" id="pharmacare-rates">
+  <div class="pc-container">
+
+    <!-- Header -->
+    <div class="pc-header">
+      <span class="pc-eyebrow">Guardian Express Courier Corp. &bull; Medical &amp; Pharmacy Division</span>
+      <h1>Pharmacare Standard Clinical Rates (2026)</h1>
+      <p class="pc-subtitle">
+        Dedicated Calgary and regional Alberta medical logistics. All prices are in CAD (+ 5% Alberta GST) with all-in transparent pricing and zero surprise fuel surcharges.
+      </p>
+      <div class="pc-trust-badges">
+        <span class="pc-badge">HIA Privacy Compliant</span>
+        <span class="pc-badge">UN3373 Category B Bio-Secure</span>
+        <span class="pc-badge">2&deg;C &ndash; 8&deg;C Active PCM Cold-Chain</span>
+        <span class="pc-badge">Direct Courier Hand-Off</span>
+      </div>
+    </div>
+
+    <!-- 1. Calgary Metro & Clinical Services -->
+    <div class="pc-card">
+      <div class="pc-card-header">
+        <h2>Calgary Metro &amp; Clinical Services</h2>
+        <p>On-demand medical, prescription, and diagnostic specimen transport within Calgary city limits.</p>
+      </div>
+      <div class="pc-table-wrap">
+        <table class="pc-table">
+          <thead>
+            <tr>
+              <th>Medical Service</th>
+              <th>Rate</th>
+              <th>Details</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="pc-service-name">Prescription Delivery &mdash; Calgary Metro</td>
+              <td class="pc-price">$32</td>
+              <td class="pc-notes">Standard 3&ndash;5 hr window; direct hand-off</td>
+            </tr>
+            <tr>
+              <td class="pc-service-name">Same-Day Pharmacy Route (Priority 2-Hr)</td>
+              <td class="pc-price">$50</td>
+              <td class="pc-notes">Time-sensitive prescriptions &amp; clinic runs</td>
+            </tr>
+            <tr>
+              <td class="pc-service-name">Diagnostic Lab Specimen Run (UN3373 Ambient)</td>
+              <td class="pc-price">$42</td>
+              <td class="pc-notes">15&deg;C&ndash;25&deg;C bio-secure specimen transport</td>
+            </tr>
+            <tr>
+              <td class="pc-service-name">Chilled Cold-Chain Specimen Run (2&deg;C &ndash; 8&deg;C)</td>
+              <td class="pc-price">$65</td>
+              <td class="pc-notes">Active PCM cooler + temperature monitoring</td>
+            </tr>
+            <tr>
+              <td class="pc-service-name">Hospital / Clinic Inter-Facility Transfer</td>
+              <td class="pc-price">$70</td>
+              <td class="pc-notes">Direct A-to-B transport, zero extra stops</td>
+            </tr>
+            <tr>
+              <td class="pc-service-name">STAT Cold-Chain Urgent Run (Immediate / Under 2 Hr)</td>
+              <td class="pc-price">$95</td>
+              <td class="pc-notes">Priority dispatch + 2&deg;C&ndash;8&deg;C cold-chain unit</td>
+            </tr>
+            <tr>
+              <td class="pc-service-name">Frozen Pathology / Tissue Transport (-2
